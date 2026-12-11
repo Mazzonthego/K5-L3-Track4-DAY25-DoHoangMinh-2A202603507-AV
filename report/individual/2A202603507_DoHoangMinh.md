@@ -2,11 +2,13 @@
 
 - Họ tên: Do Hoang Minh
 - MSSV: 2A202603507
-- Repo: https://github.com/Mazzonthego/K5-L3-Track4-DAY25-DoHoangMinh-2A202603507-AV
 
-> Link fork Public dùng để nộp trên LMS.
 
-Số liệu lấy từ `results.json` và `results/*.csv` do code sinh ra. Phép tính tay ghi rõ công thức. Mọi kết quả là **mô phỏng** trong AV-SIM.
+Số liệu lấy từ `results.json` và `results/*.csv` do code sinh ra. 
+
+Phép tính tay ghi rõ công thức. 
+
+Mọi kết quả là **mô phỏng** trong AV-SIM.
 
 **Quy ước đọc bảng so sánh:** mỗi kết luận luôn nêu 2 thứ — **metric** (đo gì: CTE rms = sai lệch khỏi làn, `jerk_max_settled` = giật lớn nhất sau 1 giây đầu, `completed` = hoàn thành lượt) và **điều kiện** (tốc độ m/s, trễ s).
 
@@ -136,8 +138,6 @@ Không làm bonus (mpc, safety filter, tier đều chưa chạy).
 
 ## Ghi nhận hỗ trợ
 
-- **Trợ lý AI (AutoClaw/DSH):** viết code các khối TODO trong `av_lab/solution.py` theo công thức trong docstring; gỡ lỗi tham chiếu ngang của TODO 7; viết dàn ý báo cáo. Tôi đã đọc và đối chiếu từng công thức với docstring (bán kính quay, Stanley tại trục trước, đa thức bậc 5, PID chống bão hoà).
-- **Tài liệu:** README nhánh AV, `docs/READING.md` (diffusion planner), docstring các hàm trong `av_lab/` và `avsim/`.
 
 ---
 
