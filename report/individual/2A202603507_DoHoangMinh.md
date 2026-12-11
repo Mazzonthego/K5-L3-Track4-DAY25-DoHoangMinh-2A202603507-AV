@@ -1,7 +1,7 @@
 # Báo cáo Day 25 · Lập kế hoạch và điều khiển · Nhánh AV
 
 - Họ tên: Do Hoang Minh
-- MSSV: 2A202603507
+- MSSV: 2A202603507 
 
 
 Số liệu lấy từ `results.json` và `results/*.csv` do code sinh ra. 
