@@ -18,3 +18,6 @@ __pycache__/
 # local secrets
 .env
 .env.*
+
+# local study notes (not a submission file)
+step.md
